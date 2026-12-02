@@ -191,9 +191,9 @@
      "In the original Fate/Zero, Lancer was the most handsome of them all: one glance at the beauty mark under his eye and hearts were lost. Kimi inherits that natural good looks and charm. Its Master **Yang Zhilin** talks about \"**aesthetics**\" and \"**taste**\" to anyone who will listen, and a restrained, high-end polish runs through everything from the model's prose to the product UI and brand visuals. With the most delicate, silky Chinese prose in the industry and an elegant product experience, it effortlessly won over hordes of students, content creators and white-collar users. **Others compete on parameters; Kimi competes on looking good.**"
     ],
     [
-     "Lancer's Eternal Luck E",
+     "Luck E",
      "Causality Curse",
-     "Every time it lands a highlight play and nears the summit, disaster strikes from the sky. It poured huge ad spend into educating the domestic consumer market, only for Ruler (DeepSeek) to burst in out of nowhere and steal the entire spotlight; just as it tried to regroup, its old employer and investors dragged it into a PR quagmire with an arbitration notice. It gritted its teeth and paid a **premium** for a batch of overseas compute, only to have it **cut off in one stroke** right after paying: no GPUs, and the money gone. And once things finally calmed down, its own **relations lead** started shooting their mouth off online, setting a fire that blew straight back and dragged down the whole army's reputation. **The spear isn't too slow; Luck E is simply written into its fate.**"
+     "Since time immemorial, Lancers have had Luck E. Every time it lands a highlight play and nears the summit, disaster strikes from the sky. It poured huge ad spend into educating the domestic consumer market, only for Ruler (DeepSeek) to burst in out of nowhere and steal the entire spotlight; just as it tried to regroup, its old employer and investors dragged it into a PR quagmire with an arbitration notice. It gritted its teeth and paid a **premium** for a batch of overseas compute, only to have it **cut off in one stroke** right after paying: no GPUs, and the money gone. And once things finally calmed down, its own **relations lead** started shooting their mouth off online, setting a fire that blew straight back and dragged down the whole army's reputation. **The spear isn't too slow; Luck E is simply written into its fate.**"
     ]
    ],
    "nps": [
@@ -245,7 +245,8 @@
    ],
    "profileLbl": "Master Profile",
    "profile": [
-    "A Silicon Valley warlord who took Waver's “steal a relic to join the war” script, turned it dark, and amplified it ten-thousandfold. In pure research talent and raw Magic Circuits, **Sam Altman** is honestly an “outsider” next to grandmasters like Ilya and Hassabis. But he is bold, ruthless and impossibly well-connected: he outright stole the house, privatizing the non-profit that Musk paid to found and using it as his catalyst. With peerless pie-in-the-sky hype and capital alliance-building, he roped in Microsoft, SoftBank and the hundred-billion-dollar “Stargate” as his external mana furnaces."
+    "A Silicon Valley warlord who took Waver's “steal a relic to join the war” script, turned it dark, and amplified it ten-thousandfold. In pure research talent and raw Magic Circuits, **Sam Altman** is honestly an “outsider” next to grandmasters like Ilya and Hassabis. But he is bold, ruthless and impossibly well-connected: he outright stole the house, privatizing the non-profit that Musk paid to found and using it as his catalyst. With peerless pie-in-the-sky hype and capital alliance-building, he roped in Microsoft, SoftBank and the hundred-billion-dollar “Stargate” as his external mana furnaces.",
+    "Yet however dishonorable the Master, the Servant's own origins are beyond dispute: **GPT is the firstborn of generative AI**. When ChatGPT descended in November 2022, it dragged large models out of papers and labs and into the daily lives of hundreds of millions overnight. **The horn that opened this Holy Grail War was blown by him.** Nearly every Servant present learned to ride by chasing his chariot tracks; he is the only one whom every rival uses as the yardstick to define itself."
    ],
    "skillsLbl": "Class & Personal Skills",
    "skills": [
@@ -253,6 +254,16 @@
      "Charisma",
      "Mass Mindshare Hegemony",
      "In the eyes of most ordinary people, no need to understand architectures or parameters: **the three letters “GPT” are AI itself**."
+    ],
+    [
+     "Trailblazer",
+     "Firstborn of Generative AI",
+     "Latecomers can overtake him on the leaderboards, but they can never rewrite the fact that the first to make the world believe in AI was GPT. Every time a new model launches, the headline is always \"**beats GPT**\": even a rival's victory has to be announced in his name."
+    ],
+    [
+     "Imperial Privilege",
+     "Mastery of Every Modality",
+     "Born a king of language, he used a single imperial privilege to bring the skills of painters, singers and storytellers under his banner. A wave of Ghibli-style images once flooded the whole internet overnight, \"**melting**\" the GPUs, as his Master put it. Today **Image 2.6** still sits on the throne as the **strongest image-generation model**; however well the pursuers draw, they are only copying his brushwork. Add real-time voice and video generation, and from text to sound and picture, wherever the King of Conquerors' chariot rolls becomes his territory."
     ],
     [
      "Pie in the Sky & Ghosting",
